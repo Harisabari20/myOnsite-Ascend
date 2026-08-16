@@ -1,0 +1,26 @@
+{
+  "description": "The same exact event repeated three times — final state must match a single ingestion.",
+  "events": [
+    {
+      "source": "linkedin",
+      "user_id": "user_dup",
+      "timestamp": "2026-02-01T08:00:00Z",
+      "skills": ["Kotlin", "Java"],
+      "confidence_score": 0.80
+    },
+    {
+      "source": "linkedin",
+      "user_id": "user_dup",
+      "timestamp": "2026-02-01T08:00:00Z",
+      "skills": ["Kotlin", "Java"],
+      "confidence_score": 0.80
+    },
+    {
+      "source": "linkedin",
+      "user_id": "user_dup",
+      "timestamp": "2026-02-01T08:00:00Z",
+      "skills": ["Kotlin", "Java"],
+      "confidence_score": 0.80
+    }
+  ]
+}

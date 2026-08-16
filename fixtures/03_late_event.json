@@ -1,0 +1,26 @@
+{
+  "description": "A late-arriving event with an earlier timestamp is listed after later events — state must reconstruct in chronological order.",
+  "events": [
+    {
+      "source": "hr_portal",
+      "user_id": "user_late",
+      "timestamp": "2026-03-15T14:00:00Z",
+      "skills": ["AWS", "Docker"],
+      "confidence_score": 0.90
+    },
+    {
+      "source": "linkedin",
+      "user_id": "user_late",
+      "timestamp": "2026-03-10T10:00:00Z",
+      "skills": ["Python", "PostgreSQL"],
+      "confidence_score": 0.85
+    },
+    {
+      "source": "job_seeker",
+      "user_id": "user_late",
+      "timestamp": "2026-03-05T08:00:00Z",
+      "skills": ["Python 3", "SQL"],
+      "confidence_score": 0.75
+    }
+  ]
+}

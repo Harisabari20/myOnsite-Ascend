@@ -1,0 +1,7 @@
+source,user_id,timestamp,skills,confidence_score
+job_seeker,user123,2026-08-16T05:21:44Z,"Java|Kotlin|SQL",0.95
+linkedin,user123,2026-08-16T06:00:00Z,"Java|Python|SQL",0.90
+hr_portal,user123,2026-08-16T07:00:00Z,"Java|Kotlin|SQL|Python",0.98
+job_seeker,user456,2026-08-16T08:00:00Z,"Python|HTML|CSS",0.85
+linkedin,user456,2026-08-16T09:00:00Z,"Python|JavaScript|HTML|CSS",0.92
+hr_portal,user456,2026-08-16T10:00:00Z,"Python|JavaScript",0.97
